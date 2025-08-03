@@ -37,9 +37,6 @@ AI 應用規劃師題庫練習 App (含授權系統)
 ├── new_questions.json      # 題庫資料來源 (JSON 格式)
 ├── manifest.json           # PWA 設定檔
 ├── sw.js                   # Service Worker (PWA 離線功能)
-├── README.md               # 專案說明文件
-├── LICENSE                 # 授權條款
-├── .gitignore              # Git 忽略清單
 └── icons/                  # PWA 所需的應用程式圖示
     ├── icon-192x192.png
     └── icon-512x512.png
